@@ -1,0 +1,20 @@
+workspace:
+  id: 288b5ba3-61f6-4c03-9250-eb494d65cc58
+cloudResources:
+  collections:
+    ../postman/collections/SafeStar Service API: 57437662-839ca721-20b5-4b20-81be-84359a811183
+    ../postman/collections/SafeStar Service Testing: 57437662-c96d2767-ca57-46d8-a0ec-4da83ea42296
+  environments:
+    ../postman/environments/Local.environment.yaml: 57437662-4b03b7a6-2f71-4271-8260-925f05e0fc7c
+    ../postman/environments/Prod.environment.yaml: 57437662-12a28eb5-8f73-48fd-937f-dcd3e72b8d59
+    ../postman/environments/Test.environment.yaml: 57437662-eacef342-080e-4883-a6c4-625a03bed31b
+  specs:
+    ../postman/specs/SafeStar_Spec.yaml: 81eb88fe-7612-4c42-b390-bacec3374a47
+    ../postman/specs/FakeRESTApi.Web V1/index.json: 1b061190-14dc-4ff3-9a9f-52cd101afea9
+localResources:
+  specs:
+    - ../postman/specs/FakeRESTApi.Web V1/index.json
+resourceNameMappings:
+  specs:
+    - ../postman/specs/FakeRESTApi.Web V1/index.json: FakeRESTApi.Web V1
+    - ../postman/specs/SafeStar_Spec.yaml: SafeStar Service API
